@@ -1,0 +1,21 @@
+const arr = [1, [2, [3, 4], 5], 6];
+
+
+const array = arr.flat(Infinity);
+
+console.log(array); // [ 1, 2, 3, 4, 5, 6 ]
+
+
+// map
+
+const result1 = array.map((a) => a * 3);
+
+console.log(result1); // [ 3, 6, 9, 12, 15, 18 ]
+
+// reduce
+
+const result2 = array.reduce((a,b) => a + b, 0);
+
+console.log(result2); // 21
+
+
