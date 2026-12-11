@@ -89,6 +89,15 @@
 
 </script>
 
+<!-- *Remember:
+
+Rest: Collects arguments into an array.
+Spread: Expands an array into individual arguments. -->
+
+<!-- function (...args) => (i.e : return function (...args)) is a "Rest Parameter" - It collects all arguments passed to the debounced function into an array.
+cb(...args) is "Spread Syntax" => It takes the collected arguments from the array and passes them individually to the callback function. -->
+
+
 
 </html>
 
