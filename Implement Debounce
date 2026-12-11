@@ -107,7 +107,14 @@ Code reusability: Use the same function with different operations.
 Event handling: Execute code when a user clicks a button.
 Asynchronous operations: Execute code when an operation finishes.
 Timers: Execute code after a specified delay.
-Array methods: Perform operations using map(), filter(), and forEach(). -->
+Array methods: Perform operations using map(), filter(), and forEach(). 
+
+Think of callbacks like this:
+
+Normal function: "Execute this task now."
+Callback function: "Here is a task. Execute it when required."
+
+-->
 
 
 
