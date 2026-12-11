@@ -97,6 +97,18 @@ Spread: Expands an array into individual arguments. -->
 <!-- function (...args) => (i.e : return function (...args)) is a "Rest Parameter" - It collects all arguments passed to the debounced function into an array.
 cb(...args) is "Spread Syntax" => It takes the collected arguments from the array and passes them individually to the callback function. -->
 
+<!-- 2. Why Do We Need Callback Functions?
+
+The main purpose of callbacks is to allow one function to decide when to execute another function.
+
+Callbacks are useful for:
+
+Code reusability: Use the same function with different operations.
+Event handling: Execute code when a user clicks a button.
+Asynchronous operations: Execute code when an operation finishes.
+Timers: Execute code after a specified delay.
+Array methods: Perform operations using map(), filter(), and forEach(). -->
+
 
 
 </html>
