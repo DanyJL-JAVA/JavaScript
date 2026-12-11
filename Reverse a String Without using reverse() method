@@ -22,8 +22,13 @@ const getReversedInt = () => [...String(num)].map(Number).reduce((a,b) => b + a,
 //2. If you Need again back to Integer Wrap it with .map(Number)
 
 
-console.log(getReversedStr(num));
-console.log(getReversedInt(num));
+console.log(getReversedStr(num)); //54321
+console.log(getReversedInt(num)); //54321
+
+//Summing the Value.
+var sum = [...String(num)].map(Number).reduce((a,b) => b + a,0);
+
+console.log(sum); // 15
 
 
 ////////////////////////////////////////////// Easy Way ////////////////////////////
