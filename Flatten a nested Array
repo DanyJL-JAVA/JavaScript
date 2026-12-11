@@ -1,6 +1,20 @@
-
 const arr = [1, [2, [3, 4], 5], 6];
 
 const result = arr.flat(Infinity);
 
 console.log(result); // [ 1, 2, 3, 4, 5, 6 ]
+
+
+// Sum of Array
+
+let sum = 0;
+
+for(let a of result){
+
+  sum += a;
+  
+}
+
+
+console.log(sum); // 21
+
