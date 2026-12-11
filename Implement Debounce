@@ -51,7 +51,7 @@
     const myDebounce = (cb,d) => {
         let timer;
 
-        return function (...args) {
+        return function (...args) { // Actually in here we no need of (...args) because We're not passing any value in the "debouncedCount();" Function.
 
 
             if (timer) clearTimeout(timer);
